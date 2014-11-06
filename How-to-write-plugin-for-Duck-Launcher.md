@@ -1,5 +1,5 @@
 ##### What are plugins?
-A plugin is simply an extension of the search feature. Instead of searching only for apps, the user can search for just about anytihng. He/She just needs a plugin for it. It could be search results from online services, or from local media files, or anything else. It does not limit itself in search results, though. As the plugin returns some html code, it can use the powerfull web languages(javascript,etc..) to create interaction with the user. 
+A plugin is simply an extension of the search feature. Instead of searching only for apps, the user can search for just about anytihng. Just needs a plugin for it. It could be search results from online services, or from local media files, or anything else. It does not limit itself in search results, though. As the plugin returns some html code, it can use the powerfull web languages(javascript,etc..) to create interaction with the user. 
 ##### How does a plugin work?
 The search plugin will be queried when the user types `#<plugin-name> <query>` and presses enter. Then the plugin's `Search()` function is called, this function should return some html code. The plugin is in python 2.
 
