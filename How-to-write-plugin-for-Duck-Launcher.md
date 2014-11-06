@@ -7,16 +7,16 @@ The search plugin will be queried when the user types `#<plugin-name> <query>` a
 Plugins are stored in `~/.duck-plugins` (`~` stands for the home directory), each plugin is in a folder which should have the name that you chose for your plugin (`<plugin-name>` in the example above). In that folder, only one file is needed: `plugin.py` is the script that contains the functions that will be called by Duck Launcher, but that folder can contain template html files, and static files.
 
 ###### plugin.py
-  
+    
     def Search(query, color=None, font=None):         
              #'query' is search query    
              #'color' is the launcher's main color     
              #'font' id the font used by the launcher
-	
-             ###Do whatever you like
-	     #-------
-	     ###like templating, etc...
-	     return "<html><h1>You searched for: {}</h1></html>".format(query)
+
+             ###Do whatever you like 
+             #######################
+             ###like templating, etc..
+             return "<html><h1>You searched for: {}</h1></html>".format(query)
 
     #JS function events
     def onFormSubmit(elements):
