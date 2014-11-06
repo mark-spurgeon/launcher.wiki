@@ -6,9 +6,7 @@ The search plugin will be queried when the user types `#<plugin-name> <query>` a
 ##### What's in a plugin?
 Plugins are stored in `~/.duck-plugins` (`~` stands for the home directory), each plugin is in a folder which should have the name that you chose for your plugin (`<plugin-name>` in the example above). In that folder, only one file is needed: `plugin.py` is the script that contains the functions that will be called by Duck Launcher, but that folder can contain template html files, and static files.
 
-##### plugin.py
-Here is an example of plugin.py:
-
+###### plugin.py
   
     def Search(query, color=None, font=None):         
              #'query' is search query    
@@ -28,7 +26,7 @@ Here is an example of plugin.py:
     def onDataSent(object, value):
             print "object: "+object +" value: "+value
 
-#### In details:
+##### In details:
  * Search(query,color=None,font=None)
        This function is very simple, it just returns the html code that will be displayed on the launcher.
  * onFormSubmit(elements):
