@@ -27,9 +27,9 @@ Plugins are stored in `~/.duck-plugins` (`~` stands for the home directory), eac
             print "object: "+object +" value: "+value
 
 ##### In details:
- * **Search(query,color=None,font=None)**      
+ * **Search(query,color=None,font=None)**        
        This function is very simple, it just returns the html code that will be displayed on the launcher.
- * **onFormSubmit(elements)**          
+ * **onFormSubmit(elements)**      
        This is a function that can be called by Javascript inside the html, it's called with:`Duck.submitForm()`. 
        The `elements` value is a list of elements objects(they are dicts). which give the element's `id`,`name`,`value`,etc...
        It enables to call a python function via javascript, just as the next function.
