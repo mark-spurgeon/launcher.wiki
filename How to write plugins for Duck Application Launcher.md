@@ -1,4 +1,4 @@
-##### What are plugins?
+_s_##### What are plugins?
 Plugins are simply extensions of the search feature. Instead of searching only for apps, the user can search for just about anytihng. Just needs a plugin for it. It could be search results from online services, or from local media files, or anything else. As the plugin returns some html code, powerfull web languages(javascript,etc..) can be used to create interaction with the user. 
 ##### How does a plugin work?
 The search plugin is activated when the user types `#<plugin-name> <query>` and presses enter. Then the plugin's `Search()` function is called, this function should return some html code.
