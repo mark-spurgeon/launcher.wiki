@@ -1,4 +1,4 @@
-_s_##### What are plugins?
+##### What are plugins?
 Plugins are simply extensions of the search feature. Instead of searching only for apps, the user can search for just about anytihng. Just needs a plugin for it. It could be search results from online services, or from local media files, or anything else. As the plugin returns some html code, powerfull web languages(javascript,etc..) can be used to create interaction with the user. 
 ##### How does a plugin work?
 The search plugin is activated when the user types `#<plugin-name> <query>` and presses enter. Then the plugin's `Search()` function is called, this function should return some html code.
@@ -9,7 +9,7 @@ Plugins are stored in `~/.duck-plugins` (`~` stands for the home directory), eac
 ###### plugin.py
     
     def Search(query, color=None, font=None):         
-             #'query' is search query [string]
+             #'query' is search query [string]_kj_
              #'color' is the launcher's main color [(r,g,b)]    
              #'font' id the font used by the launcher [string]
 
