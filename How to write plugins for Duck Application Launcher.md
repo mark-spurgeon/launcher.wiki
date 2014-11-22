@@ -9,7 +9,7 @@ Plugins are stored in `~/.duck-plugins` (`~` stands for the home directory), eac
 ###### plugin.py
     
     def Search(query, color=None, font=None):         
-             #'query' is search query [string]_kj_
+             #'query' is search query [string]
              #'color' is the launcher's main color [(r,g,b)]    
              #'font' id the font used by the launcher [string]
 
