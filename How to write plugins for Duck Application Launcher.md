@@ -37,6 +37,6 @@ Plugins are stored in `~/.duck-plugins` (`~` stands for the home directory), eac
        It's also a function that can be used by javascript like so: `Duck.sendData(object, value)`. This function is very flexible, the idea is that the `object` is what defines that data (an id), and the `value` is..well..the value. 
 
 ##### Debugging
-     The only way to debug a plugin is to run Duck Launcher from the terminal and check if there are any errors.
+The only way to debug a plugin is to run Duck Launcher from the terminal and check if there are any errors.
 ##### Publishing
-     Currently there is no way to install or publish plugins other than manually, but possibly the next release of Duck Launcher will have some kind of 'plugin market'.
+Currently there is no way to install or publish plugins other than manually, but possibly the next release of Duck Launcher will have some kind of 'plugin market'.
