@@ -1,5 +1,7 @@
 #How to write plugins for Duck Launcher
->For Duck Launcher version 0.69 and higher.      
+       
+>For Duck Launcher version 0.69 and higher.
+             
 This wiki is aimed at explaining how to write plugins for Duck Launcher. We are going to create a very simple plugin, we'll prepare all the needed files, see how they work, install the plugin locally and finally we'll see how to upload it to Duck Launcher's plugin repository.
 ##What are plugins?
 *#TODO*
