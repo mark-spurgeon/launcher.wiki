@@ -28,7 +28,7 @@ The main one is the `Search()` function, which simply get arguments and returns 
 
 > If you need access to static files, the whole path of the file should be written in the html code (ie: "file:///usr/share/duck-launcher/plugins/example-plugin/logo.svg").          
 
-The next function is not required, but might be quite useful. Basically it's a function can be called by the javascript code within the html code. It allows you to send data from javascript to the python code, it has two arguments, one that should describe an object or an ID (a unique name letting you know what it is), the other should be its value.
+The next function is not required, but might be quite useful. Basically it's a function can be called by the javascript code within the html code. It allows you to send data from javascript to python, it has two arguments, one that should describe an object or an ID (a unique name letting you know what it is), the other should be its value.
 
     def onDataSent(object,value):
         #ex: object="name", value="John"
@@ -69,4 +69,4 @@ For our plugin, it would be :
 Debugging is not super easy, you could run `duck-launcher` in a terminal, launch the plugin and watch for errors. Alternatively, the use of notifications, popup windows could help, or a better solution would be to write the errors(from the python script) to a log file.      
 ##Uploading
 In order to get some plugins, Duck Launcher has a simple "Plugin Store"(feel free to offer another name for it) which lets users install the plugins that are hosted in Duck Launcher's dedicated repository.
-Currently there is other way to upload a plugin than asking me, so if you have a created a plugin that you want to share, please e-mail me at theduck.dev@gmail.com
+Currently there is no other way to upload a plugin than asking me, so if you have a created a plugin that you want to share, please e-mail me at theduck.dev@gmail.com
