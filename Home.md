@@ -2,7 +2,7 @@
 
 
 ### Help us grow by creating plugins
-There's a howto [here](https://github.com/the-duck/launcher/wiki/How-to-write-plugins-for-Duck-Application-Launcher)
+There's a howto [here](https://github.com/the-duck/launcher/wiki/Writing-a-plugin-for-Duck-Launcher---0.69)
 
 ### Requests
 Don't hesitate filing bugs to share your thoughts, ideas or requests, or just to talk. [Here.](https://github.com/the-duck/launcher/issues/new)
