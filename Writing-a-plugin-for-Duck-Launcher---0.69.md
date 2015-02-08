@@ -69,4 +69,4 @@ For our plugin, it would be :
 Debugging is not super easy, you could run `duck-launcher` in a terminal, launch the plugin and watch for errors. Alternatively, the use of notifications, popup windows could help, or a better solution would be to write the errors(from the python script) to a log file.      
 ##Uploading
 In order to get some plugins, Duck Launcher has a simple "Plugin Store"(feel free to offer another name for it) which lets users install the plugins that are hosted in Duck Launcher's dedicated repository.
-Currently there is no other way to upload a plugin than asking me, so if you have a created a plugin that you want to share, please e-mail me at theduck.dev@gmail.com
+Currently there is no other way to upload a plugin than contacting us at theduck.dev@gmail.com
